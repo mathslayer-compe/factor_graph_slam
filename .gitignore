@@ -1,0 +1,14 @@
+.venv
+data
+docs
+ECE276A_PR2.pdf
+code/__pycache__
+code/results
+code/results_fixed
+**/__pycache__/
+*.py[cod]
+
+# Catch all results and data files
+**/results/
+**/results_fixed/
+*.npy
